@@ -3,33 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Surana College | Sadhana</title>
+  <meta name="description" content="Screenshot-based demonstration of Surana College MCA's Sadhana IT Club page.">
+  <meta name="theme-color" content="#33317e">
+  <title>IT Club: Sadhana | Surana College MCA — Demo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h2>Surana College</h2>
-    <p>Department of MCA</p>
+  <a class="skip-link" href="#sadhana">Skip to Sadhana</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-vision" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 4 5 16M16 4l-5 16M4 10h16"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 4v5c0 4-4 7-8 9-4-2-8-5-8-9V7zM8 11l3 3 5-6"/></symbol>
+    <symbol id="i-case" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="1"/><path d="M8 7V4h8v3M9 13h6M12 10v6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M8 14c-4-5-1-10 4-10s8 5 4 10l-2 3h-4zM10 20h4M12 1v1M3 5l2 1M1 11h2M19 6l2-1M21 11h2"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="5" rx="1"/><path d="M9 12h1M13 12h3M9 16h1M13 16h3"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="m7 8 3 4-3 4M13 16h4"/></symbol>
+    <symbol id="i-forum" viewBox="0 0 24 24"><path d="M4 4h16v13H9l-5 4zM8 8h8M8 12h5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 5-7 7 7 7M16 5l7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M21 11v1a9 9 0 1 1-5-8M8 11l4 4L22 4"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </svg>
+  <header class="site-header" id="page-top">
+    <div class="mobile-bar"><span>Surana College · MCA</span><button type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNavigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button></div>
+    <nav class="top-navigation" id="mainNavigation" aria-label="College navigation">
+      <a href="https://www.suranacollege.edu.in/" target="_blank" rel="noopener noreferrer">Home</a>
+      <button type="button" data-section="About-Us">About-Us</button>
+      <button type="button" data-section="Academics">Academics</button>
+      <button type="button" data-section="Examination">Examination</button>
+      <button type="button" data-section="Campus Connect">Campus Connect</button>
+      <button type="button" data-section="Achievements">Achievements</button>
+      <button type="button" data-section="Gallery">Gallery</button>
+      <button type="button" data-section="Research">Research</button>
+      <button type="button" data-section="Placement">Placement</button>
+      <button type="button" data-section="IQAC">IQAC</button>
+      <button type="button" data-section="Statutory Compliance">Statutory Compliance</button>
+      <button type="button" data-section="Contact Us">Contact Us</button>
+    </nav>
   </header>
-
-  <main>
-    <p class="breadcrumb">College / MCA / Sadhana</p>
-
-    <section>
-      <span class="badge">THE IT CLUB</span>
-      <h1>SADHANA</h1>
-      <h3>Practice for Perfection</h3>
-      <p>
-        A platform for students to participate in events,
-        take aptitude tests and develop their skills.
-      </p>
-
-      <button id="openPortal">Open Sadhana Portal</button>
-      <p id="message" role="status"></p>
-    </section>
-  </main>
-
-  <footer>Demonstration page — not the official college website.</footer>
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="MCA quick navigation">
+      <details class="quick-navigation" id="quickNavigation" open>
+        <summary><h2>Quick Navigation</h2><svg class="icon navigation-chevron" aria-hidden="true"><use href="#i-up"/></svg></summary>
+        <nav aria-label="MCA sections">
+          <button type="button" data-section="Program Overview"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Program Overview</button>
+          <button type="button" data-section="Vision and Mission"><svg class="icon" aria-hidden="true"><use href="#i-vision"/></svg>Vision and Mission</button>
+          <button type="button" data-section="Educational Outcomes"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Educational Outcomes</button>
+          <button type="button" data-section="Program Outcomes"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Program Outcomes</button>
+          <button type="button" data-section="Placements"><svg class="icon" aria-hidden="true"><use href="#i-case"/></svg>Placements</button>
+          <button type="button" data-section="MCA News Letter"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>MCA News Letter</button>
+          <button type="button" data-section="MCA Blogs"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>MCA Blogs</button>
+          <button type="button" data-section="Innovational Projects"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>Innovational Projects</button>
+          <button type="button" data-section="Course Matrix"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg>Course Matrix</button>
+          <a href="#sadhana" class="current" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>Sadhana – IT Club</a>
+          <button type="button" data-section="Forum"><svg class="icon" aria-hidden="true"><use href="#i-forum"/></svg>Forum</button>
+        </nav>
+      </details>
+    </aside>
+    <main class="sadhana-content" id="sadhana" tabindex="-1">
+      <div class="heading-layout">
+        <div class="section-heading">
+          <h1>IT Club: <span>Sadhana</span></h1><div class="heading-rule" aria-hidden="true"></div>
+          <p class="motto">"Practice for Perfection"</p>
+        </div>
+        <section class="login-card" aria-labelledby="loginHeading">
+          <div class="login-card-heading">
+            <h2 id="loginHeading">Login</h2>
+            <div class="login-toggle" role="tablist" aria-label="Login type">
+              <button type="button" id="studentLoginTab" role="tab" aria-selected="true" aria-controls="loginPanel" tabindex="0" data-login-role="student">Student</button>
+              <button type="button" id="facultyLoginTab" role="tab" aria-selected="false" aria-controls="loginPanel" tabindex="-1" data-login-role="faculty">Faculty</button>
+            </div>
+          </div>
+          <div id="loginPanel" role="tabpanel" aria-labelledby="studentLoginTab">
+            <form id="loginForm" novalidate>
+              <div class="login-fields">
+                <div><label for="loginId">Login ID / Email</label><input id="loginId" type="text" placeholder="Student login ID" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="loginNote loginStatus" required></div>
+                <div><label for="loginPassword">Password</label><input id="loginPassword" type="password" placeholder="Demo password" autocomplete="off" aria-describedby="loginNote loginStatus" required></div>
+              </div>
+              <button class="login-submit" id="loginSubmit" type="submit">Login as Student</button>
+              <p class="login-note" id="loginNote">Demo only — use sample details, not your real password.</p>
+              <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+      <section class="introduction" aria-label="About Sadhana"><p>Introduced in 2005-2006, <strong>Sadhana</strong> is a signature weekly event organized <em>by students, for students.</em> It serves as a dynamic platform to bridge the gap between academic learning and the rigorous soft skill demands of the global IT industry.</p></section>
+      <div class="feature-grid">
+        <section class="portfolio-card" aria-labelledby="portfolioHeading">
+          <h2 id="portfolioHeading"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Weekly Events Portfolio</h2>
+          <ul class="event-tags" aria-label="Sadhana weekly activities"><li>App Development</li><li>Aptitude Training</li><li>Web Designing</li><li>Product Launch</li><li>Start-up Ideas</li><li>Group Discussions</li><li>Mock Interviews</li><li>Paper Presentations</li></ul>
+        </section>
+        <section class="objectives-card" aria-labelledby="objectivesHeading">
+          <h2 id="objectivesHeading">Club Objectives</h2>
+          <ul>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Gain exposure to Industrial IT demands</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Develop Dynamic Leadership Qualities</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Overcome Stage Fear &amp; Boost Confidence</span></li>
+          </ul>
+          <button type="button" class="gallery-button" id="openGallery">View Event Gallery <span aria-hidden="true">→</span></button>
+        </section>
+      </div>
+      <nav class="event-archives" aria-label="Sadhana event archives">
+        <button type="button" class="archive-button archive-latest" data-archive="2025-2026">Sadhana Events lists (2025-2026)</button>
+        <button type="button" class="archive-button" data-archive="2024-2025">Sadhana Events lists (2024-2025)</button>
+      </nav>
+      <p id="message" class="sr-only" role="status"></p>
+    </main>
+  </div>
+  <footer class="site-footer"><span>Demonstration page — not the official college website.</span><a href="https://www.suranacollege.edu.in/mca" target="_blank" rel="noopener noreferrer">Official MCA page</a><button type="button" id="openPortal">Open Sadhana Portal</button></footer>
+  <a class="back-to-top" href="#page-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+  <dialog class="demo-dialog" id="demoDialog" aria-labelledby="dialogTitle" aria-describedby="dialogDescription">
+    <div class="dialog-heading"><span class="dialog-eyebrow">Sadhana · Website Demo</span><button type="button" id="closeDialog" class="dialog-close" aria-label="Close dialog">×</button></div>
+    <h2 id="dialogTitle"></h2><p id="dialogDescription"></p>
+    <div class="dialog-actions"><button type="button" id="dismissDialog">Close</button><a href="https://www.suranacollege.edu.in/mca" target="_blank" rel="noopener noreferrer">Official MCA page</a></div>
+  </dialog>
 </body>
 </html>
